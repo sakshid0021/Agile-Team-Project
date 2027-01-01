@@ -1,6 +1,4 @@
 # Agile-Team-Project
-Mini project for Agile project
-##Team Members
 -Student A
 -Student B
 -Student C
